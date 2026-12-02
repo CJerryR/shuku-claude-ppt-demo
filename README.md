@@ -1,6 +1,6 @@
-# 术库 · Claude 风格 PPT 编辑工作台（静态演示）
+# 术库 · PPT 编辑工作台（静态演示）
 
-本仓库为术库（Shuku）「Claude 风格 PPT 编辑工作台」的纯静态前端演示版本（构建自 `Shuku` 提交 `97ef1670`）。
+本仓库为术库（Shuku）新版 PPT 编辑工作台的纯静态前端演示版本（构建自 `Shuku` 提交 `192c01a5`）。
 
 - **在线预览**：https://CJerryR.github.io/shuku-claude-ppt-demo/
 - **数据来源**：内置示例课件，不连接任何后端业务接口。
